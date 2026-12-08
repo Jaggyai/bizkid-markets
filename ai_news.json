@@ -1,26 +1,30 @@
 [
     {
-        "rss": "UK social media ban for under-16s to start on 26 May",
-        "emoji": "🚫",
+        "rss": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+        "emoji": "📦",
         "type": "industry",
-        "title": "Kids' Social App Ban Coming Soon",
-        "story": "A new rule says kids under 16 can't use some apps anymore. This means they might spend more time playing outside or reading.",
-        "storyBig": "A recent regulation will prevent children under 16 from accessing certain social media platforms. This could lead to increased engagement with traditional toys and books, affecting digital and physical entertainment markets.",
-        "think": "How might this change affect the companies that make toys and books?",
-        "bull": "More kids might play with toys like PAWZ and BORD.",
-        "bear": "Some kids might be upset about not using their favorite apps.",
-        "impacts": {"BORD": 3, "BOOK": 2, "PIXL": -5}
+        "title": "New Rules for Package Deliveries",
+        "story": "Some people had trouble getting their packages, so new rules might be made to help. Delivery companies need to make sure kids get their toys and games on time.",
+        "storyBig": "Regulators are considering stricter guidelines for delivery companies to improve customer satisfaction. This could affect how quickly and reliably packages from companies like DLVR reach consumers.",
+        "think": "Why is it important for package deliveries to be on time?",
+        "bull": "Getting toys and games faster sounds fun!",
+        "bear": "New rules might make deliveries more expensive.",
+        "impacts": {
+            "DLVR": 5
+        }
     },
     {
-        "rss": "Do you need a back-up bank account? Why millions of people already have one",
-        "emoji": "💰",
+        "rss": "India to release bulk whisky held in trade tariff row",
+        "emoji": "🌾",
         "type": "industry",
-        "title": "Why Have a Backup Piggy Bank?",
-        "story": "Some people like to have more than one piggy bank to keep track of their money better. It helps them save for special things!",
-        "storyBig": "Many individuals find benefits in maintaining multiple savings accounts to better manage their finances and save for specific goals. This trend can impact how kids learn about saving and budgeting money.",
-        "think": "Why might it be a good idea to have more than one way to save money?",
-        "bull": "Extra piggy banks can help with saving for toys like PLSH or BIKE.",
-        "bear": "It may become confusing to keep track of multiple savings.",
-        "impacts": {"BKPK": 4, "PENC": 2, "BOTS": -3}
+        "title": "New Rules for Farm Trades",
+        "story": "There was a big decision about how farmers trade their crops. This could change how much farmers get paid for their work.",
+        "storyBig": "A regulatory decision will impact the tariffs on agricultural trades, potentially affecting the revenue for crop farmers. This adjustment could influence market prices and the profitability of farming companies like FARM.",
+        "think": "How do rules about trade affect what farmers grow?",
+        "bull": "Changing rules might help farmers earn more.",
+        "bear": "New trade rules could make some crops more expensive.",
+        "impacts": {
+            "FARM": 4
+        }
     }
 ]
