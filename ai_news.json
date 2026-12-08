@@ -1,1 +1,26 @@
-[{"rss":"Nvidia shares tumble and US markets slide on ongoing AI concerns","emoji":"🤖","type":"industry","title":"Robots Cause Stock Market Wiggle!","story":"Some people got nervous about robots and computers, so they sold their stocks. This made the prices go down a bit.","storyBig":"Investor concerns about the future of AI technology led to a sell-off, causing a decline in related stocks and affecting the broader market. This highlights the sensitivity of markets to technological uncertainties.","think":"Why do you think people worry about new technology?","bull":"New robot games might be exciting!","bear":"People might worry too much about robots.","impacts":{"ROBO":-5,"BOTS":-3}},{"rss":"Wall Street to launch all-night share trading","emoji":"🌜","type":"industry","title":"Stock Market Open All Night!","story":"Now you can trade stocks even when it's bedtime! The stock market will stay open all night long.","storyBig":"The stock market is extending its trading hours to operate 24/7, allowing investors to trade stocks at any time. This move aims to increase accessibility and flexibility for traders worldwide.","think":"How do you think staying open all night could help or hurt the stock market?","bull":"Traders can trade whenever they want!","bear":"Staying open all night might be tiring.","impacts":{"APPS":4,"MOVI":2}}]
+[
+    {
+        "rss": "UK social media ban for under-16s to start on 26 May",
+        "emoji": "🚫",
+        "type": "industry",
+        "title": "Kids' Social App Ban Coming Soon",
+        "story": "A new rule says kids under 16 can't use some apps anymore. This means they might spend more time playing outside or reading.",
+        "storyBig": "A recent regulation will prevent children under 16 from accessing certain social media platforms. This could lead to increased engagement with traditional toys and books, affecting digital and physical entertainment markets.",
+        "think": "How might this change affect the companies that make toys and books?",
+        "bull": "More kids might play with toys like PAWZ and BORD.",
+        "bear": "Some kids might be upset about not using their favorite apps.",
+        "impacts": {"BORD": 3, "BOOK": 2, "PIXL": -5}
+    },
+    {
+        "rss": "Do you need a back-up bank account? Why millions of people already have one",
+        "emoji": "💰",
+        "type": "industry",
+        "title": "Why Have a Backup Piggy Bank?",
+        "story": "Some people like to have more than one piggy bank to keep track of their money better. It helps them save for special things!",
+        "storyBig": "Many individuals find benefits in maintaining multiple savings accounts to better manage their finances and save for specific goals. This trend can impact how kids learn about saving and budgeting money.",
+        "think": "Why might it be a good idea to have more than one way to save money?",
+        "bull": "Extra piggy banks can help with saving for toys like PLSH or BIKE.",
+        "bear": "It may become confusing to keep track of multiple savings.",
+        "impacts": {"BKPK": 4, "PENC": 2, "BOTS": -3}
+    }
+]
