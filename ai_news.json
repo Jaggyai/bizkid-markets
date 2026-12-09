@@ -1,30 +1,26 @@
 [
     {
+        "rss": "Anthropic tries to block Claude AI from being used to crack security systems",
+        "emoji": "🔒",
+        "type": "industry",
+        "title": "AI Robots Need Stronger Shields",
+        "story": "The robot world is buzzing as robot makers want to keep their creations safe from sneaky attacks. They are working hard to make sure robots are only used for good things.",
+        "storyBig": "As AI technology becomes more advanced, companies are focusing on enhancing cybersecurity to prevent misuse. This is crucial to protect sensitive systems and data from potential threats.",
+        "think": "Why is it important to keep robots safe from bad actions?",
+        "bull": "New safety measures can make robots more reliable and trustworthy.",
+        "bear": "If not handled well, this could slow down fun robot projects.",
+        "impacts": {"ROBO": 5, "BOTS": 4}
+    },
+    {
         "rss": "'Knock louder!' - Parcel delivery firms may face stricter rules",
         "emoji": "📦",
         "type": "industry",
-        "title": "New Rules for Package Deliveries",
-        "story": "Some people had trouble getting their packages, so new rules might be made to help. Delivery companies need to make sure kids get their toys and games on time.",
-        "storyBig": "Regulators are considering stricter guidelines for delivery companies to improve customer satisfaction. This could affect how quickly and reliably packages from companies like DLVR reach consumers.",
-        "think": "Why is it important for package deliveries to be on time?",
-        "bull": "Getting toys and games faster sounds fun!",
-        "bear": "New rules might make deliveries more expensive.",
-        "impacts": {
-            "DLVR": 5
-        }
-    },
-    {
-        "rss": "India to release bulk whisky held in trade tariff row",
-        "emoji": "🌾",
-        "type": "industry",
-        "title": "New Rules for Farm Trades",
-        "story": "There was a big decision about how farmers trade their crops. This could change how much farmers get paid for their work.",
-        "storyBig": "A regulatory decision will impact the tariffs on agricultural trades, potentially affecting the revenue for crop farmers. This adjustment could influence market prices and the profitability of farming companies like FARM.",
-        "think": "How do rules about trade affect what farmers grow?",
-        "bull": "Changing rules might help farmers earn more.",
-        "bear": "New trade rules could make some crops more expensive.",
-        "impacts": {
-            "FARM": 4
-        }
+        "title": "Delivery Boxes Need Extra Care",
+        "story": "Some kids didn't get their packages on time because the delivery people were too quiet. Now, delivery companies might have to do better so everyone gets their packages safely.",
+        "storyBig": "Delivery services are under scrutiny as many customers report delivery challenges. New regulations may require companies to improve customer service and delivery reliability.",
+        "think": "What should delivery companies do to make sure packages are delivered on time?",
+        "bull": "Better rules can make sure everyone gets their deliveries quickly and safely.",
+        "bear": "If rules become too strict, it might take longer for packages to arrive.",
+        "impacts": {"DLVR": 3}
     }
 ]
