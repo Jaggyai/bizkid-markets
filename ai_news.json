@@ -1,26 +1,28 @@
+```json
 [
     {
-        "rss": "Anthropic tries to block Claude AI from being used to crack security systems",
-        "emoji": "🔒",
-        "type": "industry",
-        "title": "AI Robots Need Stronger Shields",
-        "story": "The robot world is buzzing as robot makers want to keep their creations safe from sneaky attacks. They are working hard to make sure robots are only used for good things.",
-        "storyBig": "As AI technology becomes more advanced, companies are focusing on enhancing cybersecurity to prevent misuse. This is crucial to protect sensitive systems and data from potential threats.",
-        "think": "Why is it important to keep robots safe from bad actions?",
-        "bull": "New safety measures can make robots more reliable and trustworthy.",
-        "bear": "If not handled well, this could slow down fun robot projects.",
-        "impacts": {"ROBO": 5, "BOTS": 4}
-    },
-    {
-        "rss": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+        "rss": "Royal Mail six-day delivery duty may need to change, regulator says",
         "emoji": "📦",
         "type": "industry",
-        "title": "Delivery Boxes Need Extra Care",
-        "story": "Some kids didn't get their packages on time because the delivery people were too quiet. Now, delivery companies might have to do better so everyone gets their packages safely.",
-        "storyBig": "Delivery services are under scrutiny as many customers report delivery challenges. New regulations may require companies to improve customer service and delivery reliability.",
-        "think": "What should delivery companies do to make sure packages are delivered on time?",
-        "bull": "Better rules can make sure everyone gets their deliveries quickly and safely.",
-        "bear": "If rules become too strict, it might take longer for packages to arrive.",
-        "impacts": {"DLVR": 3}
+        "title": "Delivery Days Might Change Soon",
+        "story": "DLVR, the delivery company, might change how many days they deliver packages each week. This means you could get your packages on different days than before.",
+        "storyBig": "The package delivery industry is considering reducing the number of delivery days per week. This potential change could affect how efficiently packages reach their destinations and may influence consumer satisfaction.",
+        "think": "How would you feel if packages came fewer days a week?",
+        "bull": "New delivery schedules might save companies money.",
+        "bear": "Fewer delivery days could delay your package arrivals.",
+        "impacts": {"DLVR": 4}
+    },
+    {
+        "rss": "US inflation steady at 3.7% - here's what is happening with prices",
+        "emoji": "💸",
+        "type": "industry",
+        "title": "Prices of Things Stay the Same",
+        "story": "Many products, like FIZZ soda and PZZA pizza, are still costing about the same as last month. This is because the inflation rate hasn't changed much.",
+        "storyBig": "Inflation remains steady, meaning the prices of goods like soda and pizza have not increased significantly. This consistency helps consumers plan their budgets without worrying about sudden price hikes.",
+        "think": "Why is it important for prices to stay the same?",
+        "bull": "Stable prices mean you can buy your favorite snacks without needing more money.",
+        "bear": "If prices don't drop, some things may still be too expensive for some people.",
+        "impacts": {"FIZZ": 2, "PZZA": 2}
     }
 ]
+```
