@@ -1,28 +1,26 @@
-```json
 [
     {
-        "rss": "Royal Mail six-day delivery duty may need to change, regulator says",
-        "emoji": "📦",
+        "rss": "UK economy stalls in October but overall growth robust",
+        "emoji": "📉",
         "type": "industry",
-        "title": "Delivery Days Might Change Soon",
-        "story": "DLVR, the delivery company, might change how many days they deliver packages each week. This means you could get your packages on different days than before.",
-        "storyBig": "The package delivery industry is considering reducing the number of delivery days per week. This potential change could affect how efficiently packages reach their destinations and may influence consumer satisfaction.",
-        "think": "How would you feel if packages came fewer days a week?",
-        "bull": "New delivery schedules might save companies money.",
-        "bear": "Fewer delivery days could delay your package arrivals.",
-        "impacts": {"DLVR": 4}
+        "title": "BizKid Economy Pauses in October",
+        "story": "The BizKid world didn't grow much in October. But don't worry, it's still getting bigger overall.",
+        "storyBig": "The BizKid economy experienced a temporary halt in growth during October, which surprised analysts. However, the overall trend shows a robust expansion, indicating resilience.",
+        "think": "What can companies do when growth stops for a bit?",
+        "bull": "The economy is still strong overall!",
+        "bear": "A pause in growth can signal caution.",
+        "impacts": {"FIZZ": 2, "CNDY": 2, "PZZA": 1, "CRNC": 1}
     },
     {
-        "rss": "US inflation steady at 3.7% - here's what is happening with prices",
-        "emoji": "💸",
-        "type": "industry",
-        "title": "Prices of Things Stay the Same",
-        "story": "Many products, like FIZZ soda and PZZA pizza, are still costing about the same as last month. This is because the inflation rate hasn't changed much.",
-        "storyBig": "Inflation remains steady, meaning the prices of goods like soda and pizza have not increased significantly. This consistency helps consumers plan their budgets without worrying about sudden price hikes.",
-        "think": "Why is it important for prices to stay the same?",
-        "bull": "Stable prices mean you can buy your favorite snacks without needing more money.",
-        "bear": "If prices don't drop, some things may still be too expensive for some people.",
-        "impacts": {"FIZZ": 2, "PZZA": 2}
+        "rss": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "emoji": "⛽",
+        "type": "regional",
+        "title": "Toy Brick Prices Rise in Busy Areas",
+        "story": "In some busy neighborhoods, toy bricks cost more. That's because there's less competition between stores.",
+        "storyBig": "In certain high-traffic areas, the cost of toy bricks has increased. This is due to reduced competition among retailers, leading to price hikes.",
+        "think": "Why might fewer stores mean higher prices?",
+        "bull": "Some stores might find new ways to compete!",
+        "bear": "Prices might stay high if nothing changes.",
+        "impacts": {"BLOK": 3}
     }
 ]
-```
