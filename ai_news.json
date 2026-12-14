@@ -1,1 +1,32 @@
-[{"rss":"How to keep your parcels safe from thieves ahead of Christmas","emoji":"📦","type":"industry","title":"Keep Your Packages Safe This Season","story":"With lots of gifts being delivered, it's important to keep packages safe. Make sure to get them quickly or ask a neighbor to help.","storyBig":"As the holiday shopping season approaches, the risk of package theft increases. Consumers are advised to use secure delivery options and consider neighborly assistance to safeguard their parcels.","think":"How can we make sure packages are safe?","bull":"More deliveries mean gifts for everyone!","bear":"Be careful, packages might go missing.","impacts":{"DLVR":5}},{"rss":"Lego owner set to take over UK theme park giant","emoji":"🎢","type":"company","title":"Toy Maker Buys Theme Park Company","story":"The toy brick company is buying a big theme park. This means more fun places to visit with toy-themed rides!","storyBig":"The well-known toy brick manufacturer is acquiring a major theme park company. This strategic purchase aims to blend toy-themed attractions into popular amusement venues, enhancing the visitor experience.","think":"What new rides could they create with toys?","bull":"New rides could make parks super fun!","bear":"Big changes might take time to finish.","impacts":{"BLOK":4,"PARK":3}}]
+```json
+[
+    {
+        "rss": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "emoji": "🏝️",
+        "type": "industry",
+        "title": "Solar Energy Shines Bright!",
+        "story": "Sunny Power is selling its old energy places and buying more solar panels. This helps them catch more sun and make clean energy.",
+        "storyBig": "Sunny Power is divesting from traditional energy sectors and investing heavily in solar technology. This strategic shift aims to boost its renewable energy portfolio and impact the solar industry positively.",
+        "think": "Why do you think Sunny Power is focusing more on solar energy now?",
+        "bull": "More solar panels mean cleaner energy for everyone!",
+        "bear": "Switching old places might be costly and take time.",
+        "impacts": {
+            "SOLR": 5
+        }
+    },
+    {
+        "rss": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "emoji": "⛽",
+        "type": "regional",
+        "title": "Toy Car Fuel Price Races Up",
+        "story": "In some towns, the price of fuel for toy cars has gone up because there are not many places selling it. This means less racing fun for kids.",
+        "storyBig": "In certain areas, the cost of toy car fuel has increased due to limited competition among sellers. This price hike affects kids' ability to enjoy their toy car races.",
+        "think": "How can more sellers help keep fuel prices down?",
+        "bull": "High prices might encourage new fuel sellers to open!",
+        "bear": "Kids might have to wait to race their toy cars.",
+        "impacts": {
+            "RCCR": -3
+        }
+    }
+]
+```
