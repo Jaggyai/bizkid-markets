@@ -1,1 +1,26 @@
-[{"rss":"Huge demand for Grand Theft Auto VI drives up shop sales","emoji":"🎮","type":"industry","title":"Video Game Craze Boosts Store Sales","story":"Lots of kids want the new PIXL game. That's making more people shop in stores.","storyBig":"The release of a highly anticipated PIXL video game has significantly increased retail store sales, with discounts further boosting this trend.","think":"Why do new games make people shop more?","bull":"New games are exciting and fun!","bear":"Sometimes games can be expensive.","impacts":{"PIXL":4,"DLVR":2}},{"rss":"Amazon versus Walmart – the race for faster delivery","emoji":"🚚","type":"industry","title":"Speedy Delivery Race Heats Up","story":"DLVR wants to deliver packages faster than anyone else. They're working extra hard to win!","storyBig":"DLVR is heavily investing to improve delivery speeds, aiming to outpace competitors in the logistics sector.","think":"Why is fast delivery important for companies?","bull":"Getting packages fast is awesome!","bear":"Faster delivery might cost more.","impacts":{"DLVR":5}}]
+[
+    {
+        "rss": "Amazon versus Walmart – the race for faster delivery",
+        "emoji": "🚚",
+        "type": "industry",
+        "title": "Race for Speedy Deliveries!",
+        "story": "Two big stores are trying to deliver packages faster than ever. They're spending lots of money to make sure you get your toys and books super quick!",
+        "storyBig": "Two major retailers are heavily investing in logistics to accelerate delivery times. This competition aims to enhance customer satisfaction by fulfilling orders faster than before.",
+        "think": "Why does fast delivery make shopping more fun?",
+        "bull": "Getting toys and books quickly is exciting and convenient!",
+        "bear": "Faster delivery might mean workers have to rush more, which can be stressful.",
+        "impacts": {"DLVR": 5}
+    },
+    {
+        "rss": "Huge demand for Grand Theft Auto VI drives up shop sales",
+        "emoji": "🎮",
+        "type": "company",
+        "title": "Video Game Sales Go Up!",
+        "story": "A super popular video game is making lots of people buy it. Stores are happy because they're selling more games than before.",
+        "storyBig": "The release of a highly anticipated video game has significantly boosted sales for retailers. Increased consumer interest and promotional discounts have contributed to the surge.",
+        "think": "What makes a game so exciting that everyone wants it?",
+        "bull": "Popular games can bring joy to lots of people and boost sales.",
+        "bear": "If a game is too popular, stores might run out quickly!",
+        "impacts": {"PIXL": 4}
+    }
+]
