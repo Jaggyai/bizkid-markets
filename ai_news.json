@@ -1,26 +1,26 @@
 [
     {
+        "rss": "China threatens measures against US laws to restrict AI chip exports",
+        "emoji": "🤖",
+        "type": "industry",
+        "title": "Robot Chip Exports Face Challenges",
+        "story": "There's a bit of a mix-up in the robot world! Some places make computer chips for robots, but they're having a hard time because of new rules. This might change how many robot toys can be made.",
+        "storyBig": "New export restrictions on computer chips, essential for building robots, have created tension in the tech industry. These regulations might affect the production and availability of robot-related technology.",
+        "think": "What happens if robot chips are hard to get?",
+        "bull": "Fewer chips might make each one more special and valuable.",
+        "bear": "Robot makers might run out of chips to build new toys.",
+        "impacts": {"ROBO": -4, "BOTS": -5}
+    },
+    {
         "rss": "Amazon versus Walmart – the race for faster delivery",
         "emoji": "🚚",
         "type": "industry",
-        "title": "Race for Speedy Deliveries!",
-        "story": "Two big stores are trying to deliver packages faster than ever. They're spending lots of money to make sure you get your toys and books super quick!",
-        "storyBig": "Two major retailers are heavily investing in logistics to accelerate delivery times. This competition aims to enhance customer satisfaction by fulfilling orders faster than before.",
-        "think": "Why does fast delivery make shopping more fun?",
-        "bull": "Getting toys and books quickly is exciting and convenient!",
-        "bear": "Faster delivery might mean workers have to rush more, which can be stressful.",
+        "title": "The Race for Fastest Toy Delivery",
+        "story": "Two big delivery trucks are racing to see who can get toys to kids the fastest! They're trying really hard to be the quickest so kids aren't kept waiting too long for their toys.",
+        "storyBig": "Major delivery companies are investing heavily to increase the speed of their delivery services. This could lead to faster shipping, enhancing customer satisfaction and potentially boosting sales.",
+        "think": "Why is speedy delivery important for kids waiting for toys?",
+        "bull": "Fast delivery means toys arrive sooner and kids are happier.",
+        "bear": "Rushing deliveries might cause mix-ups or broken toys.",
         "impacts": {"DLVR": 5}
-    },
-    {
-        "rss": "Huge demand for Grand Theft Auto VI drives up shop sales",
-        "emoji": "🎮",
-        "type": "company",
-        "title": "Video Game Sales Go Up!",
-        "story": "A super popular video game is making lots of people buy it. Stores are happy because they're selling more games than before.",
-        "storyBig": "The release of a highly anticipated video game has significantly boosted sales for retailers. Increased consumer interest and promotional discounts have contributed to the surge.",
-        "think": "What makes a game so exciting that everyone wants it?",
-        "bull": "Popular games can bring joy to lots of people and boost sales.",
-        "bear": "If a game is too popular, stores might run out quickly!",
-        "impacts": {"PIXL": 4}
     }
 ]
