@@ -1,1 +1,35 @@
-[{"rss":"Giant airship company goes into administration","emoji":"🛩️","type":"industry","title":"Toy Brick Company Faces Challenges","story":"The BLOK toy brick company is having trouble because they can't get enough money to make new toys. Now, they need to figure out a new way to keep making fun toys for kids.","storyBig":"BLOK, the toy brick company, is facing financial difficulties as they struggle to secure necessary funding for production. This situation highlights the importance of effective financial management and access to capital for business sustainability.","think":"What can a company do to get the money it needs to make new products?","bull":"BLOK could find a way to create even more exciting toys!","bear":"BLOK might struggle to make enough new toys for everyone.","impacts":{"BLOK":-5}},{"rss":"Pet owners given more information on vet costs as reforms kick in","emoji":"🐾","type":"company","title":"Pet Supply Prices Get Clearer","story":"PAWZ pet supplies is now showing clear prices for all their pet care items. This helps pet owners know exactly what they are paying for.","storyBig":"PAWZ pet supplies has implemented transparent pricing for their pet care products. This change aims to enhance consumer trust and allow better financial planning for pet owners.","think":"Why is it important for companies to show clear prices?","bull":"Now pet owners can easily plan their budgets!","bear":"Clear prices might show that some items are more expensive than expected.","impacts":{"PAWZ":4}}]
+```json
+[
+    {
+        "rss": "Demand for cash jumps in Canada after cyber-attack warning",
+        "emoji": "💰",
+        "type": "industry",
+        "title": "Piggy Bank Popularity Soars!",
+        "story": "Kids are saving coins in piggy banks more than ever! Some parents worry they won't be able to use digital money if computers go down, so they're using more cash instead.",
+        "storyBig": "Due to concerns about digital outages, there's a shift towards increased cash usage as families prioritize having tangible money on hand. This change influences spending habits and the way transactions are handled.",
+        "think": "Why might it be important to have cash when technology doesn't work?",
+        "bull": "It's exciting to see kids learn about saving and handling real money.",
+        "bear": "But it could be tricky if schools or shops aren't ready for more cash payments.",
+        "impacts": {
+            "LNCH": 2,
+            "BKPK": 2,
+            "PENC": 3
+        }
+    },
+    {
+        "rss": "Festive 1p supermarket veg sale causes farmer fury",
+        "emoji": "🥦",
+        "type": "industry",
+        "title": "Veggie Prices Drop, But Farmers Sad",
+        "story": "Supermarkets are selling veggies for just 1 penny! While it's great for shoppers, farmers say they can't make money because their costs are going up.",
+        "storyBig": "The drastic reduction in vegetable prices at supermarkets causes a ripple effect in the agricultural sector, where farmers are unable to cover rising production costs, highlighting a disparity in the supply chain.",
+        "think": "Why do low prices make it hard for farmers to earn money?",
+        "bull": "Kids can buy more veggies with their pocket money.",
+        "bear": "Farmers might stop growing veggies if they can't earn enough.",
+        "impacts": {
+            "GRNS": -5,
+            "LNCH": -2
+        }
+    }
+]
+```
