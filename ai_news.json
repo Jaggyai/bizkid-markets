@@ -1,34 +1,34 @@
 ```json
 [
     {
-        "rss": "Demand for cash jumps in Canada after cyber-attack warning",
-        "emoji": "💰",
+        "rss": "Boxing Day sales off to steady start, early data suggests",
+        "emoji": "📈",
         "type": "industry",
-        "title": "Piggy Bank Popularity Soars!",
-        "story": "Kids are saving coins in piggy banks more than ever! Some parents worry they won't be able to use digital money if computers go down, so they're using more cash instead.",
-        "storyBig": "Due to concerns about digital outages, there's a shift towards increased cash usage as families prioritize having tangible money on hand. This change influences spending habits and the way transactions are handled.",
-        "think": "Why might it be important to have cash when technology doesn't work?",
-        "bull": "It's exciting to see kids learn about saving and handling real money.",
-        "bear": "But it could be tricky if schools or shops aren't ready for more cash payments.",
+        "title": "Big Sale Day Starts!",
+        "story": "Today is a big sale day, and lots of people are shopping! But this year, a tiny bit fewer people went to the stores than last year.",
+        "storyBig": "The annual big sale event saw slightly fewer shoppers than expected, with a 0.2% decrease compared to last year. This might impact sales figures for various companies selling fun products.",
+        "think": "Why do you think fewer people went shopping this year?",
+        "bull": "Many people are still excited about shopping and finding great deals!",
+        "bear": "Fewer shoppers might mean that some companies will not sell as many products as they hoped.",
         "impacts": {
-            "LNCH": 2,
-            "BKPK": 2,
-            "PENC": 3
+            "PLSH": 3,
+            "BORD": 2,
+            "BKPK": 1
         }
     },
     {
-        "rss": "Festive 1p supermarket veg sale causes farmer fury",
-        "emoji": "🥦",
+        "rss": "Pet owners given more information on vet costs as reforms kick in",
+        "emoji": "🐾",
         "type": "industry",
-        "title": "Veggie Prices Drop, But Farmers Sad",
-        "story": "Supermarkets are selling veggies for just 1 penny! While it's great for shoppers, farmers say they can't make money because their costs are going up.",
-        "storyBig": "The drastic reduction in vegetable prices at supermarkets causes a ripple effect in the agricultural sector, where farmers are unable to cover rising production costs, highlighting a disparity in the supply chain.",
-        "think": "Why do low prices make it hard for farmers to earn money?",
-        "bull": "Kids can buy more veggies with their pocket money.",
-        "bear": "Farmers might stop growing veggies if they can't earn enough.",
+        "title": "Pet Care Costs Are Clearer!",
+        "story": "Pet owners can now see how much it costs to take care of their pets. This helps them plan better for their pet's needs.",
+        "storyBig": "New rules require pet care providers to show clear price lists for common treatments, helping pet owners make informed decisions about expenses. This transparency could affect the pet supply industry.",
+        "think": "Why is it important for pet owners to know how much pet care costs?",
+        "bull": "Clear prices help pet owners feel confident about taking care of their furry friends!",
+        "bear": "If prices are too high, some people might struggle to afford pet care.",
         "impacts": {
-            "GRNS": -5,
-            "LNCH": -2
+            "PAWZ": 2,
+            "KITY": 1
         }
     }
 ]
