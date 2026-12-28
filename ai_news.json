@@ -1,1 +1,32 @@
-[{"rss":"Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services","emoji":"🚂","type":"regional","title":"Train Delays Cause Toy Shortages!","story":"Toy trains are running late! This means some toy stores might not get all their new toy deliveries on time.","storyBig":"Due to train disruptions in the Toyland region, deliveries of popular new toys like BLOK and RCCR are experiencing delays. Toy sellers are concerned about meeting holiday demand.","think":"What could toy stores do if trains are delayed?","bull":"When trains are fixed, lots of toys will arrive!","bear":"Stores might run out of popular toys.","impacts":{"BLOK":-5,"RCCR":-7}},{"rss":"Boxing Day sales footfall down 11% year on year","emoji":"🛍️","type":"industry","title":"Fewer Shoppers Visit Toy Stores","story":"Not as many people are visiting toy stores this year. Maybe they are shopping online or saving their money.","storyBig":"Toy stores have seen an 11% decrease in footfall compared to last year. This decline suggests a shift toward online shopping or a decrease in consumer spending during the holiday season.","think":"How can stores encourage more visitors?","bull":"More space in stores to play with toys!","bear":"Fewer visitors might mean fewer sales.","impacts":{"PLSH":-3,"BORD":-4,"PIXL":-2}}]
+[
+    {
+        "rss": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "emoji": "🚂",
+        "type": "industry",
+        "title": "Toy Train Trips Delayed!",
+        "story": "Many kids love playing with toy trains, but imagine if toy train trips couldn't run on time! Because of lots of toy trains on the tracks, some kids had to wait longer for their turn.",
+        "storyBig": "In the whimsical world of toy trains, a sudden increase in playtime traffic caused delays in train operations. This scenario highlights how congestion can impact service delivery, prompting companies to seek solutions to manage demand effectively.",
+        "think": "What can you do if you're waiting for a delayed toy train ride?",
+        "bull": "More kids are interested in playing with toy trains!",
+        "bear": "Too many toy trains on the tracks can cause delays.",
+        "impacts": {
+            "BORD": 2,
+            "RCCR": 3
+        }
+    },
+    {
+        "rss": "Pet owners given more information on vet costs as reforms kick in",
+        "emoji": "🐶",
+        "type": "industry",
+        "title": "Pet-Supply Prices Made Clearer",
+        "story": "New rules mean pet owners can now easily find out how much it costs to keep their pets healthy. This helps everyone plan better and take good care of their furry friends.",
+        "storyBig": "With new regulations in place, pet supply companies are now required to provide transparent pricing. This change aims to empower pet owners by offering clearer insights into costs, fostering a more informed and competitive market.",
+        "think": "Why is it important to know how much pet supplies cost?",
+        "bull": "Pet owners can budget better for their pets' needs.",
+        "bear": "Some pet supplies might be more expensive than expected.",
+        "impacts": {
+            "PAWZ": 4,
+            "KITY": 3
+        }
+    }
+]
