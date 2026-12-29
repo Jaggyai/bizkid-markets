@@ -1,32 +1,26 @@
 [
     {
-        "rss": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-        "emoji": "🚂",
-        "type": "industry",
-        "title": "Toy Train Trips Delayed!",
-        "story": "Many kids love playing with toy trains, but imagine if toy train trips couldn't run on time! Because of lots of toy trains on the tracks, some kids had to wait longer for their turn.",
-        "storyBig": "In the whimsical world of toy trains, a sudden increase in playtime traffic caused delays in train operations. This scenario highlights how congestion can impact service delivery, prompting companies to seek solutions to manage demand effectively.",
-        "think": "What can you do if you're waiting for a delayed toy train ride?",
-        "bull": "More kids are interested in playing with toy trains!",
-        "bear": "Too many toy trains on the tracks can cause delays.",
-        "impacts": {
-            "BORD": 2,
-            "RCCR": 3
-        }
+        "rss":"Discount retailer Poundstretcher on brink of administration",
+        "emoji":"🛒",
+        "type":"company",
+        "title":"Super Store Struggles for a New Owner",
+        "story":"Super Store, a big place where people shop for bargains, is trying hard to find a new owner. They have a little time to figure things out, or they might have to close.",
+        "storyBig":"Super Store is seeking a buyer to take over its operations as it faces financial difficulties. The company has a limited timeframe to secure a deal before potential closure.",
+        "think":"Why is finding a new owner important for Super Store?",
+        "bull":"A new owner might bring exciting changes!",
+        "bear":"If no owner is found, the store could close.",
+        "impacts":{"PLSH":3, "BORD":2}
     },
     {
-        "rss": "Pet owners given more information on vet costs as reforms kick in",
-        "emoji": "🐶",
-        "type": "industry",
-        "title": "Pet-Supply Prices Made Clearer",
-        "story": "New rules mean pet owners can now easily find out how much it costs to keep their pets healthy. This helps everyone plan better and take good care of their furry friends.",
-        "storyBig": "With new regulations in place, pet supply companies are now required to provide transparent pricing. This change aims to empower pet owners by offering clearer insights into costs, fostering a more informed and competitive market.",
-        "think": "Why is it important to know how much pet supplies cost?",
-        "bull": "Pet owners can budget better for their pets' needs.",
-        "bear": "Some pet supplies might be more expensive than expected.",
-        "impacts": {
-            "PAWZ": 4,
-            "KITY": 3
-        }
+        "rss":"Pet owners given more information on vet costs as reforms kick in",
+        "emoji":"🐾",
+        "type":"industry",
+        "title":"Pet Care Prices Get Clearer",
+        "story":"Pet owners now can see exactly how much different treatments cost. This change helps them make better choices for their furry friends.",
+        "storyBig":"Pet clinics must now provide transparent pricing for their services. This reform aims to help pet owners make informed decisions about their animal's healthcare expenses.",
+        "think":"How does knowing the price help pet owners?",
+        "bull":"Clear prices help pet owners plan better.",
+        "bear":"Some prices might still be high despite transparency.",
+        "impacts":{"PAWZ":4, "KITY":2}
     }
 ]
