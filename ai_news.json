@@ -1,1 +1,26 @@
-[{"rss":"From Gucci to Lululemon: How a boss's blunder can hurt a business","emoji":"🤔","type":"company","title":"CEO's Silly Comment Causes Trouble","story":"The boss of ToyTales said something that upset people. Now, fewer kids want to buy ToyTales toys.","storyBig":"The CEO of ToyTales made remarks that were perceived as disrespectful. As a result, the brand faced backlash, leading to a decline in toy sales as consumers reacted negatively.","think":"Why is it important for company leaders to be careful with their words?","bull":"ToyTales might learn and improve from this mistake.","bear":"Bad comments can make customers upset and hurt sales.","impacts":{"BLOK":-3,"PLSH":-2}},{"rss":"Household energy bills forecast to fall in spring - but by just 1%","emoji":"💡","type":"industry","title":"Energy Prices to Drop a Little","story":"The cost of zooming around in RC Cars will be a tiny bit cheaper soon. But, it's still more than before.","storyBig":"Energy prices are projected to decrease slightly, by about 1%, following a significant rise earlier this year. This marginal drop means costs remain relatively high, impacting activities like powering RC Cars.","think":"How do energy prices affect the cost of our toys and gadgets?","bull":"Any decrease in costs is good news for savings.","bear":"Prices are still high, even with the small drop.","impacts":{"RCCR":1,"ROBO":1}}]
+[
+    {
+        "rss": "Energy bills rise for millions as price cap jumps by 26%",
+        "emoji": "💡",
+        "type": "industry",
+        "title": "Energy Prices Soar for Winter",
+        "story": "As winter gets colder, it costs more to keep homes warm with electricity and gas. Many families will get a small help with a bonus to pay their bills.",
+        "storyBig": "With the seasonal change, energy costs have increased significantly, affecting household budgets. To alleviate the impact, a government rebate is being issued to millions of homes.",
+        "think": "Why do you think energy prices go up in winter?",
+        "bull": "More families might use solar energy to save money.",
+        "bear": "Higher bills mean less money to spend on other fun things.",
+        "impacts": {"SOLR": 3, "GRNS": 1}
+    },
+    {
+        "rss": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+        "emoji": "😬",
+        "type": "company",
+        "title": "CEO's Silly Words Cause Trouble",
+        "story": "A CEO made a big mistake by saying something not nice. Now, people might not want to buy from the company.",
+        "storyBig": "A CEO's poorly chosen words led to public backlash, potentially affecting the company's reputation and sales. It serves as a reminder of the importance of thoughtful communication in leadership.",
+        "think": "How can a leader's words affect a company's success?",
+        "bull": "This may lead to better communication training for leaders.",
+        "bear": "Negative comments can make customers unhappy and hurt sales.",
+        "impacts": {"CHOC": -2, "FIZZ": -1}
+    }
+]
